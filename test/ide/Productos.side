@@ -1,0 +1,153 @@
+{
+  "id": "2734c453-5061-46fd-9b29-6d75177279c8",
+  "version": "2.0",
+  "name": "CRUD Productos",
+  "url": "http://127.0.0.1:5000",
+  "tests": [{
+    "id": "9c57fa26-4fca-40a8-a717-7da2391fc939",
+    "name": "1. Editar producto",
+    "commands": [{
+      "id": "bbbcaef8-77c7-450b-9bed-62c7802f2951",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "28fd64ae-1995-4154-af08-6289b23481b6",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "830x775",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "cb1ec367-f2cf-41c0-9ae7-4f4a45df10ea",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Editar",
+      "targets": [
+        ["linkText=Editar", "linkText"],
+        ["css=.fila-producto:nth-child(1) .btn-editar", "css:finder"],
+        ["xpath=//a[contains(text(),'Editar')]", "xpath:link"],
+        ["xpath=//table[@id='tabla-productos']/tbody/tr/td[5]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/editar/1')]", "xpath:href"],
+        ["xpath=//td[5]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Editar')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "41d6b0f5-2d74-4fda-b939-7e7e8ce1c4da",
+      "comment": "",
+      "command": "click",
+      "target": "id=nombre",
+      "targets": [
+        ["id=nombre", "id"],
+        ["name=nombre", "name"],
+        ["css=#nombre", "css:finder"],
+        ["xpath=//input[@id='nombre']", "xpath:attributes"],
+        ["xpath=//form[@id='form-producto']/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "21f4aa2a-08c3-4567-acdb-f0aa40a997f2",
+      "comment": "",
+      "command": "storeText",
+      "target": "id=nombre",
+      "targets": [],
+      "value": "Laptop 1"
+    }, {
+      "id": "ee519add-9104-4ce0-af33-ed7649c323c0",
+      "comment": "",
+      "command": "click",
+      "target": "id=precio",
+      "targets": [
+        ["id=precio", "id"],
+        ["name=precio", "name"],
+        ["css=#precio", "css:finder"],
+        ["xpath=//input[@id='precio']", "xpath:attributes"],
+        ["xpath=//form[@id='form-producto']/input[2]", "xpath:idRelative"],
+        ["xpath=//input[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "387764cb-2e29-44ae-b532-384544c8fea8",
+      "comment": "",
+      "command": "type",
+      "target": "id=precio",
+      "targets": [
+        ["id=precio", "id"],
+        ["name=precio", "name"],
+        ["css=#precio", "css:finder"],
+        ["xpath=//input[@id='precio']", "xpath:attributes"],
+        ["xpath=//form[@id='form-producto']/input[2]", "xpath:idRelative"],
+        ["xpath=//input[2]", "xpath:position"]
+      ],
+      "value": "7000.0"
+    }, {
+      "id": "35a987e6-cf80-4e54-9cdf-abf539031628",
+      "comment": "",
+      "command": "click",
+      "target": "id=stock",
+      "targets": [
+        ["id=stock", "id"],
+        ["name=stock", "name"],
+        ["css=#stock", "css:finder"],
+        ["xpath=//input[@id='stock']", "xpath:attributes"],
+        ["xpath=//form[@id='form-producto']/input[3]", "xpath:idRelative"],
+        ["xpath=//input[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "918da940-c854-43fb-a4fe-9c944dad2bdd",
+      "comment": "",
+      "command": "type",
+      "target": "id=stock",
+      "targets": [
+        ["id=stock", "id"],
+        ["name=stock", "name"],
+        ["css=#stock", "css:finder"],
+        ["xpath=//input[@id='stock']", "xpath:attributes"],
+        ["xpath=//form[@id='form-producto']/input[3]", "xpath:idRelative"],
+        ["xpath=//input[3]", "xpath:position"]
+      ],
+      "value": "10"
+    }, {
+      "id": "00ec8a1d-a196-4567-ac95-77f319c1e26c",
+      "comment": "",
+      "command": "click",
+      "target": "id=btn-guardar",
+      "targets": [
+        ["id=btn-guardar", "id"],
+        ["css=#btn-guardar", "css:finder"],
+        ["xpath=//button[@id='btn-guardar']", "xpath:attributes"],
+        ["xpath=//form[@id='form-producto']/button", "xpath:idRelative"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,'Editar')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "87f0ed7f-d16a-4da4-aea3-b78c472208df",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.fila-producto:nth-child(1) > .nombre-producto",
+      "targets": [
+        ["css=.fila-producto:nth-child(1) > .nombre-producto", "css:finder"],
+        ["xpath=//table[@id='tabla-productos']/tbody/tr/td[2]", "xpath:idRelative"],
+        ["xpath=//td[2]", "xpath:position"],
+        ["xpath=//td[contains(.,'Laptop 1')]", "xpath:innerText"]
+      ],
+      "value": "Laptop 1"
+    }]
+  }],
+  "suites": [{
+    "id": "816fe1a8-5e72-402b-b5fa-dd7b4b385c2e",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["9c57fa26-4fca-40a8-a717-7da2391fc939"]
+  }],
+  "urls": ["http://127.0.0.1:5000/"],
+  "plugins": []
+}

@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.contenedor {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    width: 700px;
+}
+
+h1 { color: #1a1a2e; font-size: 22px; }
+h2 { color: #16213e; font-size: 18px; border-bottom: 2px solid #e0e0e0; padding-bottom: 8px; }
+
+nav { margin-bottom: 20px; }
+nav a {
+    margin-right: 15px;
+    color: #0f3460;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover { text-decoration: underline; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th { background: #16213e; color: white; }
+
+.btn-editar, .btn-eliminar {
+    padding: 4px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 13px;
+    margin-right: 5px;
+}
+.btn-editar { background: #3498db; color: white; }
+.btn-eliminar { background: #e74c3c; color: white; }
+
+label { display: block; margin-top: 12px; font-weight: bold; }
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+button {
+    margin-top: 16px;
+    background: #0f3460;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+}
+button:hover { background: #16213e; }
+.error { color: #e74c3c; font-weight: bold; }
